@@ -440,7 +440,7 @@ function render(d){
   const inner=el('div',null,'wrap hero-inner'),copy=el('div',null,'hero-copy');
   const eb=el('p','Personal Portfolio','eyebrow a');eb.style.setProperty('--i',0);
   const h=el('h1');const words=d.name.split(' ').filter(Boolean);
-  words.forEach((w,i)=>{const s=el('span',null,'word'),inn=el('span',w,i>0?'acc':'');inn.style.setProperty('--i',i);s.append(inn);h.append(s,document.createTextNode(' '))});
+  words.forEach((w,i)=>{const s=el('span',null,'word'),inn=el('span',w,'acc');inn.style.setProperty('--i',i);s.append(inn);h.append(s,document.createTextNode(' '))});
   const role=el('p',d.role,'hero-role a');role.style.setProperty('--i',3);
   copy.append(eb,h,role);
   if(d.tagline){const t=el('p',d.tagline,'hero-tagline a');t.style.setProperty('--i',4);copy.append(t)}
